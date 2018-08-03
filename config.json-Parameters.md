@@ -30,4 +30,14 @@ Below are all of the options for the config.json file, and the valid choices for
     <td>Units to display trailer mass in</td>
     <td><b>kg</b> for kilograms<br><b>t</b> for tons<br><b>lb</b> for pounds</td>
   </tr>
+  <tr>
+    <td>currencyCodeEts2</td>
+    <td>Currency code to display on screen in<br> ETS2.</td>
+    <td><b>EUR</b>, <b>CHF</b>, <b>CZK</b> <br><b>GBP</b>, <b>PLN</b>, <b>HUF</b></td>
+  </tr>
+  <tr>
+    <td>currencyCodeAts</td>
+    <td>Currency code to display on screen in<br> ATS.</td>
+    <td><b>USD</b>, <b>EUR</b></td>
+  </tr>
 </table>`
