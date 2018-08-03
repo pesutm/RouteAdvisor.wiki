@@ -8,7 +8,7 @@ Below are all of the options for the config.json file, and the valid choices for
   <tr>
     <td>language</td>
     <td>The language <b>.json</b> file to load into the <br>skin</td>
-    <td>See table below for<br> included <b>.json</b> files</td>
+    <td>See below for<br> included <b>.json</b> files</td>
   </tr>
   <tr>
     <td>timeFormat</td>
@@ -41,3 +41,6 @@ Below are all of the options for the config.json file, and the valid choices for
     <td><b>USD</b>, <b>EUR</b></td>
   </tr>
 </table>`
+Currently available languages ​​are: 
+- English
+- Serbian
