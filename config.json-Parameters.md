@@ -41,6 +41,7 @@ Below are all of the options for the config.json file, and the valid choices for
     <td><b>USD</b>, <b>EUR</b></td>
   </tr>
 </table>`
+
 Currently available languages ​​are: 
 - English
 - Serbian
