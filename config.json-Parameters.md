@@ -43,5 +43,5 @@ Below are all of the options for the config.json file, and the valid choices for
 </table>`
 
 Currently available languages ​​are: 
-- English
-- Serbian
+- English (Eng.json)
+- Serbian (Srb.json)
